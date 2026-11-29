@@ -1,7 +1,7 @@
 {
  "resort": "Arizona Snowbowl",
  "report_updated": "2026-11-28T12:11:56+00:00",
- "fetched_at": "2026-11-28T11:20-07:00",
+ "fetched_at": "2026-11-28T18:53-07:00",
  "new_snow_cm": {
   "24h": 0.0,
   "48h": 0.0,
@@ -86,11 +86,11 @@
   },
   {
    "date": "2026-12-01",
-   "snow_cm": 0.0
+   "snow_cm": 0.58
   },
   {
    "date": "2026-12-02",
-   "snow_cm": 21.41
+   "snow_cm": 20.94
   },
   {
    "date": "2026-12-03",
@@ -102,7 +102,7 @@
   },
   {
    "date": "2026-12-05",
-   "snow_cm": 7.93
+   "snow_cm": 4.76
   }
  ],
  "weather": [
@@ -188,73 +188,73 @@
   },
   {
    "date": "2026-11-29",
-   "high_c": 5.4,
-   "low_c": -1.2,
+   "high_c": 5.3,
+   "low_c": -1.3,
    "snow_cm": 0.0,
    "forecast": true,
    "type": "SLIGHTLY_CLOUDY",
-   "wind_kmh": 23,
-   "gust_kmh": 40
+   "wind_kmh": 22,
+   "gust_kmh": 39
   },
   {
    "date": "2026-11-30",
-   "high_c": 3.8,
-   "low_c": -4.1,
+   "high_c": 3.9,
+   "low_c": -3.1,
    "snow_cm": 0.0,
    "forecast": true,
    "type": "SLIGHTLY_CLOUDY",
-   "wind_kmh": 30,
-   "gust_kmh": 48
+   "wind_kmh": 33,
+   "gust_kmh": 47
   },
   {
    "date": "2026-12-01",
-   "high_c": 1.5,
-   "low_c": -3.9,
-   "snow_cm": 0.0,
+   "high_c": 1.8,
+   "low_c": -4.3,
+   "snow_cm": 0.58,
    "forecast": true,
-   "type": "CLOUDY",
-   "wind_kmh": 35,
-   "gust_kmh": 55
+   "type": "SNOW_SHOWERS",
+   "wind_kmh": 40,
+   "gust_kmh": 71
   },
   {
    "date": "2026-12-02",
-   "high_c": -1.9,
-   "low_c": -4.8,
-   "snow_cm": 21.41,
+   "high_c": -1.5,
+   "low_c": -7.1,
+   "snow_cm": 20.94,
    "forecast": true,
-   "type": "SNOW",
-   "wind_kmh": 15,
-   "gust_kmh": 46
+   "type": "SNOW_SHOWERS",
+   "wind_kmh": 20,
+   "gust_kmh": 58
   },
   {
    "date": "2026-12-03",
-   "high_c": 2.3,
-   "low_c": -8.7,
+   "high_c": 2.4,
+   "low_c": -9.0,
    "snow_cm": 0.0,
    "forecast": true,
-   "type": "SLIGHTLY_CLOUDY",
-   "wind_kmh": 8,
+   "type": "MOSTLY_SUNNY",
+   "wind_kmh": 7,
    "gust_kmh": 13
   },
   {
    "date": "2026-12-04",
-   "high_c": 2.6,
-   "low_c": -7.2,
+   "high_c": 2.4,
+   "low_c": -6.8,
    "snow_cm": 0.0,
    "forecast": true,
    "type": "CLOUDY",
-   "wind_kmh": 9,
-   "gust_kmh": 21
+   "wind_kmh": 10,
+   "gust_kmh": 22
   },
   {
    "date": "2026-12-05",
-   "high_c": 0.5,
-   "low_c": -5.9,
-   "snow_cm": 7.93,
+   "high_c": 0.6,
+   "low_c": -5.6,
+   "snow_cm": 4.76,
    "forecast": true,
-   "type": "SNOW",
+   "type": "SNOW_SHOWERS",
    "wind_kmh": 32,
-   "gust_kmh": 44
+   "gust_kmh": 46
   }
  ],
  "source": "urllib"
