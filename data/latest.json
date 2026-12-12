@@ -1,7 +1,7 @@
 {
  "resort": "Arizona Snowbowl",
  "report_updated": "2026-12-11T17:49:50+00:00",
- "fetched_at": "2026-12-11T11:50-07:00",
+ "fetched_at": "2026-12-11T19:22-07:00",
  "new_snow_cm": {
   "24h": 0.0,
   "48h": 0.0,
@@ -189,72 +189,72 @@
   {
    "date": "2026-12-12",
    "high_c": -3.6,
-   "low_c": -11.1,
+   "low_c": -9.3,
    "snow_cm": 0.0,
    "forecast": true,
    "type": "SLIGHTLY_CLOUDY",
    "wind_kmh": 16,
-   "gust_kmh": 41
+   "gust_kmh": 40
   },
   {
    "date": "2026-12-13",
-   "high_c": -4.8,
-   "low_c": -14.4,
+   "high_c": -6.1,
+   "low_c": -15.8,
    "snow_cm": 0.0,
    "forecast": true,
    "type": "SUN",
-   "wind_kmh": 19,
-   "gust_kmh": 53
+   "wind_kmh": 23,
+   "gust_kmh": 101
   },
   {
    "date": "2026-12-14",
-   "high_c": 2.8,
-   "low_c": -7.4,
+   "high_c": 1.6,
+   "low_c": -8.1,
    "snow_cm": 0.0,
    "forecast": true,
    "type": "SUN",
    "wind_kmh": 16,
-   "gust_kmh": 23
+   "gust_kmh": 21
   },
   {
    "date": "2026-12-15",
-   "high_c": 4.6,
-   "low_c": -5.5,
+   "high_c": 4.7,
+   "low_c": -5.8,
    "snow_cm": 0.0,
    "forecast": true,
    "type": "SUN",
-   "wind_kmh": 7,
-   "gust_kmh": 9
+   "wind_kmh": 8,
+   "gust_kmh": 11
   },
   {
    "date": "2026-12-16",
-   "high_c": 5.9,
+   "high_c": 4.2,
    "low_c": -5.0,
    "snow_cm": 0.0,
    "forecast": true,
-   "type": "SLIGHTLY_CLOUDY",
-   "wind_kmh": 7,
-   "gust_kmh": 13
+   "type": "CLOUDY",
+   "wind_kmh": 10,
+   "gust_kmh": 16
   },
   {
    "date": "2026-12-17",
-   "high_c": 5.3,
-   "low_c": -5.2,
+   "high_c": 3.6,
+   "low_c": -5.8,
    "snow_cm": 0.0,
    "forecast": true,
-   "type": "SLIGHTLY_CLOUDY",
-   "wind_kmh": 6,
+   "type": "MOSTLY_SUNNY",
+   "wind_kmh": 7,
    "gust_kmh": 10
   },
   {
    "date": "2026-12-18",
-   "high_c": 6.5,
-   "low_c": -4.9,
+   "high_c": 5.4,
+   "low_c": -6.2,
    "snow_cm": 0.0,
    "forecast": true,
-   "type": "SUN",
-   "wind_kmh": 7,
-   "gust_kmh": 10
+   "type": "MOSTLY_SUNNY",
+   "wind_kmh": 9,
+   "gust_kmh": 15
   }
  ],
  "source": "urllib"
