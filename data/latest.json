@@ -1,7 +1,7 @@
 {
  "resort": "Arizona Snowbowl",
  "report_updated": "2026-12-12T12:48:56+00:00",
- "fetched_at": "2026-12-12T11:26-07:00",
+ "fetched_at": "2026-12-12T19:21-07:00",
  "new_snow_cm": {
   "24h": 0.0,
   "48h": 0.0,
@@ -102,7 +102,7 @@
   },
   {
    "date": "2026-12-19",
-   "snow_cm": 0.37
+   "snow_cm": 0.0
   }
  ],
  "weather": [
@@ -188,37 +188,37 @@
   },
   {
    "date": "2026-12-13",
-   "high_c": -5.9,
-   "low_c": -15.3,
+   "high_c": -7.2,
+   "low_c": -15.6,
    "snow_cm": 0.0,
    "forecast": true,
    "type": "SUN",
-   "wind_kmh": 28,
-   "gust_kmh": 96
+   "wind_kmh": 29,
+   "gust_kmh": 90
   },
   {
    "date": "2026-12-14",
-   "high_c": -0.1,
-   "low_c": -8.1,
+   "high_c": -1.4,
+   "low_c": -8.2,
    "snow_cm": 0.0,
    "forecast": true,
    "type": "SUN",
-   "wind_kmh": 18,
-   "gust_kmh": 69
+   "wind_kmh": 22,
+   "gust_kmh": 73
   },
   {
    "date": "2026-12-15",
-   "high_c": 4.9,
-   "low_c": -6.6,
+   "high_c": 3.4,
+   "low_c": -7.1,
    "snow_cm": 0.0,
    "forecast": true,
    "type": "SUN",
-   "wind_kmh": 10,
-   "gust_kmh": 15
+   "wind_kmh": 12,
+   "gust_kmh": 17
   },
   {
    "date": "2026-12-16",
-   "high_c": 3.8,
+   "high_c": 4.5,
    "low_c": -5.5,
    "snow_cm": 0.0,
    "forecast": true,
@@ -228,33 +228,33 @@
   },
   {
    "date": "2026-12-17",
-   "high_c": 4.2,
-   "low_c": -5.7,
+   "high_c": 3.9,
+   "low_c": -6.5,
    "snow_cm": 0.0,
    "forecast": true,
    "type": "SLIGHTLY_CLOUDY",
-   "wind_kmh": 9,
-   "gust_kmh": 13
+   "wind_kmh": 11,
+   "gust_kmh": 20
   },
   {
    "date": "2026-12-18",
-   "high_c": 4.8,
-   "low_c": -5.7,
+   "high_c": 0.6,
+   "low_c": -7.9,
    "snow_cm": 0.0,
    "forecast": true,
    "type": "MOSTLY_SUNNY",
-   "wind_kmh": 14,
-   "gust_kmh": 23
+   "wind_kmh": 18,
+   "gust_kmh": 32
   },
   {
    "date": "2026-12-19",
-   "high_c": 4.7,
-   "low_c": -4.2,
-   "snow_cm": 0.37,
+   "high_c": 5.5,
+   "low_c": -6.7,
+   "snow_cm": 0.0,
    "forecast": true,
-   "type": "SNOW",
-   "wind_kmh": 15,
-   "gust_kmh": 22
+   "type": "MOSTLY_SUNNY",
+   "wind_kmh": 10,
+   "gust_kmh": 12
   }
  ],
  "source": "urllib"
