@@ -1,7 +1,7 @@
 {
  "resort": "Arizona Snowbowl",
  "report_updated": "2026-12-15T12:07:12+00:00",
- "fetched_at": "2026-12-15T23:06-07:00",
+ "fetched_at": "2026-12-16T01:09-07:00",
  "new_snow_cm": {
   "24h": 0.0,
   "48h": 0.0,
@@ -13,9 +13,9 @@
   "summit": null
  },
  "typical_depth_cm": {
-  "base": 45.0,
+  "base": 47.0,
   "middle": 44.0,
-  "summit": 53.0
+  "summit": 54.0
  },
  "lifts": {
   "open": 8,
@@ -55,27 +55,23 @@
  "opening_date": "2026-11-19",
  "closing_date": "2027-04-18",
  "now": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "type": "SUN",
-  "wind_kmh": 25,
+  "wind_kmh": 35,
   "base": {
-   "min": -2.8,
-   "max": 4.6
+   "min": -2.1,
+   "max": 6.0
   },
   "mid": {
-   "min": -4.3,
-   "max": 2.2
+   "min": -2.2,
+   "max": 3.8
   },
   "summit": {
-   "min": -7.0,
-   "max": -0.7
+   "min": -8.0,
+   "max": -0.4
   }
  },
  "snow_forecast": [
-  {
-   "date": "2026-12-15",
-   "snow_cm": 0.0
-  },
   {
    "date": "2026-12-16",
    "snow_cm": 0.0
@@ -103,19 +99,13 @@
   {
    "date": "2026-12-22",
    "snow_cm": 50.38
+  },
+  {
+   "date": "2026-12-23",
+   "snow_cm": 2.62
   }
  ],
  "weather": [
-  {
-   "date": "2026-12-08",
-   "high_c": -3.0,
-   "low_c": -9.9,
-   "snow_cm": 0.0,
-   "forecast": false,
-   "type": "SUN",
-   "wind_kmh": 22,
-   "gust_kmh": 71
-  },
   {
    "date": "2026-12-09",
    "high_c": -0.7,
@@ -191,7 +181,7 @@
    "high_c": 3.8,
    "low_c": -2.2,
    "snow_cm": 0.0,
-   "forecast": true,
+   "forecast": false,
    "type": "SUN",
    "wind_kmh": 16,
    "gust_kmh": 47
@@ -255,6 +245,16 @@
    "type": "SNOW_SHOWERS",
    "wind_kmh": 34,
    "gust_kmh": 79
+  },
+  {
+   "date": "2026-12-23",
+   "high_c": -12.9,
+   "low_c": -20.5,
+   "snow_cm": 2.62,
+   "forecast": true,
+   "type": "SNOW",
+   "wind_kmh": 19,
+   "gust_kmh": 26
   }
  ],
  "source": "urllib"
