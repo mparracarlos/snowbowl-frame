@@ -1,7 +1,7 @@
 {
  "resort": "Arizona Snowbowl",
- "report_updated": "2026-12-18T02:48:04+00:00",
- "fetched_at": "2026-12-17T22:51-07:00",
+ "report_updated": "2026-12-18T12:50:36+00:00",
+ "fetched_at": "2026-12-18T10:52-07:00",
  "new_snow_cm": {
   "24h": 0.0,
   "48h": 0.0,
@@ -13,9 +13,9 @@
   "summit": null
  },
  "typical_depth_cm": {
-  "base": 49.0,
-  "middle": 49.0,
-  "summit": 58.0
+  "base": 50.0,
+  "middle": 53.0,
+  "summit": 62.0
  },
  "lifts": {
   "open": 9,
@@ -55,27 +55,23 @@
  "opening_date": "2026-11-19",
  "closing_date": "2027-04-18",
  "now": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "type": "SUN",
-  "wind_kmh": 20,
+  "wind_kmh": 17,
   "base": {
-   "min": -0.4,
-   "max": 7.7
+   "min": 1.4,
+   "max": 8.9
   },
   "mid": {
-   "min": -1.8,
-   "max": 5.9
+   "min": 0.2,
+   "max": 7.0
   },
   "summit": {
-   "min": -5.0,
-   "max": 3.1
+   "min": -4.9,
+   "max": 3.8
   }
  },
  "snow_forecast": [
-  {
-   "date": "2026-12-17",
-   "snow_cm": 0.0
-  },
   {
    "date": "2026-12-18",
    "snow_cm": 0.0
@@ -90,32 +86,26 @@
   },
   {
    "date": "2026-12-21",
-   "snow_cm": 6.27
+   "snow_cm": 8.57
   },
   {
    "date": "2026-12-22",
-   "snow_cm": 2.8
+   "snow_cm": 0.0
   },
   {
    "date": "2026-12-23",
-   "snow_cm": 0.82
+   "snow_cm": 0.0
   },
   {
    "date": "2026-12-24",
    "snow_cm": 0.0
+  },
+  {
+   "date": "2026-12-25",
+   "snow_cm": 0.0
   }
  ],
  "weather": [
-  {
-   "date": "2026-12-10",
-   "high_c": 4.8,
-   "low_c": -2.1,
-   "snow_cm": 0.0,
-   "forecast": false,
-   "type": "SUN",
-   "wind_kmh": 9,
-   "gust_kmh": 40
-  },
   {
    "date": "2026-12-11",
    "high_c": 0.9,
@@ -188,73 +178,83 @@
   },
   {
    "date": "2026-12-18",
-   "high_c": 6.5,
-   "low_c": 0.6,
+   "high_c": 7.0,
+   "low_c": 0.2,
    "snow_cm": 0.0,
-   "forecast": true,
+   "forecast": false,
    "type": "SUN",
    "wind_kmh": 10,
-   "gust_kmh": 43
+   "gust_kmh": 32
   },
   {
    "date": "2026-12-19",
-   "high_c": 7.7,
-   "low_c": -1.5,
+   "high_c": 6.2,
+   "low_c": 1.6,
    "snow_cm": 0.0,
    "forecast": true,
-   "type": "SUN",
-   "wind_kmh": 5,
-   "gust_kmh": 9
+   "type": "MOSTLY_SUNNY",
+   "wind_kmh": 6,
+   "gust_kmh": 21
   },
   {
    "date": "2026-12-20",
-   "high_c": 5.8,
-   "low_c": -4.4,
+   "high_c": 6.2,
+   "low_c": -4.5,
    "snow_cm": 0.0,
    "forecast": true,
    "type": "MOSTLY_SUNNY",
-   "wind_kmh": 23,
-   "gust_kmh": 63
+   "wind_kmh": 20,
+   "gust_kmh": 59
   },
   {
    "date": "2026-12-21",
-   "high_c": -2.7,
-   "low_c": -9.4,
-   "snow_cm": 6.27,
+   "high_c": -2.1,
+   "low_c": -11.9,
+   "snow_cm": 8.57,
    "forecast": true,
    "type": "SNOW_SHOWERS",
-   "wind_kmh": 49,
-   "gust_kmh": 72
+   "wind_kmh": 48,
+   "gust_kmh": 69
   },
   {
    "date": "2026-12-22",
-   "high_c": -10.1,
-   "low_c": -19.2,
-   "snow_cm": 2.8,
+   "high_c": -10.5,
+   "low_c": -15.4,
+   "snow_cm": 0.0,
    "forecast": true,
-   "type": "SNOW",
-   "wind_kmh": 20,
-   "gust_kmh": 36
+   "type": "CLOUDY",
+   "wind_kmh": 19,
+   "gust_kmh": 32
   },
   {
    "date": "2026-12-23",
-   "high_c": -14.0,
-   "low_c": -21.0,
-   "snow_cm": 0.82,
+   "high_c": -12.0,
+   "low_c": -19.1,
+   "snow_cm": 0.0,
    "forecast": true,
-   "type": "SNOW",
-   "wind_kmh": 17,
-   "gust_kmh": 25
+   "type": "CLOUDY",
+   "wind_kmh": 19,
+   "gust_kmh": 23
   },
   {
    "date": "2026-12-24",
-   "high_c": -4.3,
-   "low_c": -20.8,
+   "high_c": -2.8,
+   "low_c": -19.5,
+   "snow_cm": 0.0,
+   "forecast": true,
+   "type": "SUN",
+   "wind_kmh": 19,
+   "gust_kmh": 25
+  },
+  {
+   "date": "2026-12-25",
+   "high_c": 1.7,
+   "low_c": -11.5,
    "snow_cm": 0.0,
    "forecast": true,
    "type": "MOSTLY_SUNNY",
-   "wind_kmh": 23,
-   "gust_kmh": 32
+   "wind_kmh": 17,
+   "gust_kmh": 22
   }
  ],
  "source": "urllib"
