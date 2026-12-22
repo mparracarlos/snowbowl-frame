@@ -1,9 +1,9 @@
 {
- "built_at": "2026-12-21T23:59-07:00",
+ "built_at": "2026-12-22T12:37-07:00",
  "data_fetched_at": "2026-12-21T23:59-07:00",
  "resort_report_updated": "2026-12-21T18:02:36+00:00",
  "source": "urllib",
- "stale": false,
+ "stale": true,
  "pow_pow": null,
- "error": null
+ "error": "Could not fetch OnTheSnow report. fetch_payload_with_playwright: Snow report block not found in page payload (layout may have changed)"
 }
